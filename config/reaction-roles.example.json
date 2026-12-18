@@ -1,0 +1,7 @@
+[
+    {
+        "messageId": "id of the message people react to",
+        "emoji": "custom emoji id, or a unicode emoji like ✅",
+        "roleId": "id of the role to give while the reaction is there"
+    }
+]
